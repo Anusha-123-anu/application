@@ -1,0 +1,247 @@
+/* Page background */
+body {
+  background-color: #f2f6ff; /* light background except table */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Center table container with white background */
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+/* Excel button placed at right corner */
+.top-buttons {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+
+
+.excel-btn:hover {
+  background-color: #1d74b8;
+}
+
+/* Filters row */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filters input {
+  padding: 8px;
+  width: 180px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.apply-btn,
+.reset-btn {
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.apply-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.apply-btn:hover {
+  background-color: #1f8a38;
+}
+
+.reset-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.reset-btn:hover {
+  background-color: #b52a35;
+}
+
+/* Table Styling */
+/* Table Header Styling */
+.styled-table thead th {
+  background-color: #000000;   /* Dark black color */
+  color: #ffffff;              /* White text */
+  font-weight: bold;
+  text-align: center;
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  color:black;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+  color:black;
+}
+
+/* Reduce column widths */
+.styled-table th:nth-child(2),
+.styled-table td:nth-child(2) {
+  width: 150px; /* Purchase Order */
+}
+
+.styled-table th:nth-child(3),
+.styled-table td:nth-child(3) {
+  width: 120px; /* Supplier */
+  
+}
+
+/* S.No column small */
+.styled-table th:nth-child(1),
+.styled-table td:nth-child(1) {
+  width: 70px;
+}
+
+.styled-table th:nth-child(4),
+.styled-table td:nth-child(4) {
+  width: 140px; /* Date */
+  
+}
+
+.styled-table th:nth-child(5),
+.styled-table td:nth-child(5) {
+  width: 100px; /* Status */
+  
+}
+
+.styled-table th:nth-child(6),
+.styled-table td:nth-child(6) {
+  width: 80px; /* Delete icon */
+}
+
+/* Delete icon */
+.delete-icon {
+  color: red;
+  cursor: pointer;
+}
+
+.delete-icon:hover {
+  color: darkred;
+}
+/* ===== LOGIN PAGE STYLING ===== */
+
+.login-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(to bottom right, #a856c8, #aa57b569);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: white;
+  padding: 40px;
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.login-title {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #d60898;
+}
+
+.login-box input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.login-box input:focus {
+  border-color: #9eed6a;
+  box-shadow: 0 0 4px rgba(0, 61, 115, 0.5);
+}
+
+.login-btn {
+  padding: 12px;
+  background: #0c7300;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #73b500;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.header-row {
+  position: relative;
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center; /* This keeps heading centered */
+  align-items: center;
+}
+
+/* Center heading */
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #b52a35;
+  text-align: center;
+  width: 100%;  /* Makes sure heading stays centered */
+}
+
+/* Button in right corner */
+.excel-btn {
+  position: absolute;
+  right: 0;        /* Sends button to right corner */
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 8px 14px;
+  background-color: #2a8fdd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.excel-btn:hover {
+  background-color: #1d74b8;
+}
+
